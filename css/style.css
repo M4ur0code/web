@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+}
+
+
+.contenedor-principal {
+    display: flex;
+    gap: 40px; 
+    margin-bottom: 40px;
+}
+
+.formulario, .previsualizacion {
+    flex: 1; 
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+label, input {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+input[type="color"] {
+    height: 40px;
+    cursor: pointer;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+.tarjeta {
+    padding: 30px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #ffffff; 
+    transition: background-color 0.3s ease; 
+}
+
+
+#galeria {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+
+#galeria .tarjeta {
+    width: 200px; 
+}

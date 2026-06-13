@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de Tarjetas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        
+        <div class="formulario">
+            <h2>Datos del Perfil</h2>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+            <label for="cargo">Cargo:</label>
+            <input type="text" id="cargo" placeholder="Escribe tu cargo">
+
+            <label for="colorFondo">Color favorito:</label>
+            <input type="color" id="colorFondo" value="#ffffff">
+
+            <button id="btn-generar">Generar Tarjeta</button>
+        </div>
+
+        <div class="previsualizacion">
+            <h2>Previsualización</h2>
+            <div class="tarjeta" id="tarjeta-preview">
+                <h3 id="texto-nombre">Nombre</h3>
+                <p id="texto-cargo">Cargo</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="seccion-galeria">
+        <h2>Galería de Tarjetas</h2>
+        <div id="galeria"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
